@@ -1,0 +1,68 @@
+button {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 10px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 10px;
+
+  }
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.campos {
+    display: flex;
+    margin-top: 10px;
+    border-radius: 15px;
+    justify-content: space-around;
+}
+
+
+input[type=text], input[type=password] {
+    display: flex;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 2px solid rgb(201, 201, 201);
+    border-radius: 8px;
+    margin: 0 10px;
+  }
+.imgtela {
+    width: 120px;
+    height: 120px;
+}
+
+.princpal-foto {
+    display: flex;
+    justify-content: center;
+}
+
+button:hover {
+   background-color: #03c77f;
+}
+
+.principal {
+    width: 500px;
+}
+
+
+aside {
+    display: flex;
+    background-color: #03c77f;
+    width: 500px;
+    height: 200px;
+}
+
+main {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: auto;
+
+}
